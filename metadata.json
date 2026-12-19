@@ -1,0 +1,6 @@
+{
+  "name": "Mazali — Retseptlar sayti",
+  "description": "O‘zbek milliy va jahon taomlari retseptlari, masalliqlar bo‘yicha qidiruv va haftalik ovqatlanish rejasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
